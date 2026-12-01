@@ -1,0 +1,17 @@
+{
+  "name": "adr-skill",
+  "owner": { "name": "wilsonzabron", "url": "https://github.com/wilsonzabron" },
+  "metadata": {
+    "description": "The write-adr skill for Claude Code and other Agent Skills clients."
+  },
+  "plugins": [
+    {
+      "name": "adr",
+      "source": "./",
+      "description": "Writes or supersedes architecture decision records in a short MADR-based format, after checking that the decision deserves one.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "keywords": ["adr", "madr", "documentation"]
+    }
+  ]
+}

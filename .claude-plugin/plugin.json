@@ -1,0 +1,10 @@
+{
+  "name": "adr",
+  "version": "1.0.0",
+  "description": "Writes or supersedes architecture decision records in a short MADR-based format, after checking that the decision deserves one.",
+  "author": { "name": "wilsonzabron", "url": "https://github.com/wilsonzabron" },
+  "homepage": "https://github.com/wilsonzabron/adr-skill",
+  "repository": "https://github.com/wilsonzabron/adr-skill",
+  "license": "MIT",
+  "keywords": ["adr", "architecture-decision-record", "madr", "documentation"]
+}
